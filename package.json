@@ -1,0 +1,67 @@
+{
+  "name": "alternative-obsidian-mcp",
+  "version": "0.1.0",
+  "description": "Headless Obsidian vault index over MCP — multi-vault, BM25 full-text search, link graph, transactional CRUD, stdio + HTTP transports.",
+  "keywords": [
+    "obsidian",
+    "mcp",
+    "model-context-protocol",
+    "vault",
+    "sqlite",
+    "fts",
+    "llm",
+    "claude"
+  ],
+  "license": "MIT",
+  "author": "Paulo Souza (https://github.com/paulo-fs)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/paulo-fs/alternative-obsidian-mcp.git"
+  },
+  "homepage": "https://github.com/paulo-fs/alternative-obsidian-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/paulo-fs/alternative-obsidian-mcp/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "dist"
+  ],
+  "bin": {
+    "obsidian-mcp": "./dist/bin/stdio.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/bin/stdio.js",
+    "prepublishOnly": "npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:cov": "vitest run --coverage",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "better-sqlite3": "^12.0.0",
+    "chokidar": "^4.0.0",
+    "express": "^5.0.0",
+    "gray-matter": "^4.0.3",
+    "yaml": "^2.7.1",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "@vitest/coverage-v8": "^3.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.0.0"
+  }
+}

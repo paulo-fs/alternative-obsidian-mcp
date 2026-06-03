@@ -1,0 +1,22 @@
+{
+  "vaults": [
+    {
+      "id": "personal",
+      "name": "Personal",
+      "path": "/Users/yourname/vaults/personal"
+    },
+    {
+      "id": "work",
+      "name": "Work",
+      "path": "/Users/yourname/vaults/work"
+    }
+  ],
+  "watch": {
+    "usePolling": false
+  },
+  "http": {
+    "enabled": false,
+    "port": 3000,
+    "token": "env:OBSIDIAN_MCP_TOKEN"
+  }
+}

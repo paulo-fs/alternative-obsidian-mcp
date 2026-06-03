@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.log
+
+# Internal planning/specs + analysis — not part of the published package
+.specs/
+
+# Each user's vault index lives here; exclude from repo
+# (add this line to the .gitignore of your Obsidian vault repo too)
+.obsidian-mcp/
